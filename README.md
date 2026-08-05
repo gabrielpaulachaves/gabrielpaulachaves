@@ -2,7 +2,7 @@
 
 # Gabriel de Paula
 
-### Desenvolvedor em formação • Backend • Cloud • Automação
+### Desenvolvedor em formação • Backend 
 
 Construindo projetos com JavaScript, Node.js e bancos de dados enquanto aprofundo meus estudos em desenvolvimento backend, cloud e engenharia de software.
 
@@ -30,11 +30,9 @@ Construindo projetos com JavaScript, Node.js e bancos de dados enquanto aprofund
 ![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=A8B9CC)
 ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-111111?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+
 
 </div>
 
