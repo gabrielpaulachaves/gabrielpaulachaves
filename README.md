@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gabriel de Paula
+# 👋 Gabriel de Paula
 
-### Desenvolvedor backend em formação
+### Desenvolvedor backend em formação 🚀
 
 Construindo projetos com JavaScript, Node.js e bancos de dados enquanto evoluo meus conhecimentos em desenvolvimento de software.
 
@@ -12,11 +12,17 @@ Construindo projetos com JavaScript, Node.js e bancos de dados enquanto evoluo m
   <img src="https://img.shields.io/badge/VER%20MEUS%20REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositórios">
 </a>
 
+<br><br>
+
+![Foco](https://img.shields.io/badge/FOCO-BACKEND-1F6FEB?style=flat-square)
+![Aprendendo](https://img.shields.io/badge/APRENDENDO-TODOS%20OS%20DIAS-238636?style=flat-square)
+![Projetos](https://img.shields.io/badge/PROJETOS-EM%20EVOLUÇÃO-8957E5?style=flat-square)
+
 </div>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
 ```javascript
 const gabriel = {
@@ -35,7 +41,7 @@ const gabriel = {
 
 ---
 
-## Tecnologias e ferramentas
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
@@ -75,13 +81,13 @@ const gabriel = {
 
 ---
 
-## Projetos em destaque
+## 🚀 Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [API REST](https://github.com/gabrielpaulachaves/API-REST)
+### 🔌 [API REST](https://github.com/gabrielpaulachaves/API-REST)
 
 Projeto desenvolvido para praticar a construção de APIs com **Node.js**, organização de rotas, middlewares e integração com banco de dados.
 
@@ -94,7 +100,7 @@ Projeto desenvolvido para praticar a construção de APIs com **Node.js**, organ
 </td>
 <td width="50%" valign="top">
 
-### [Blog App](https://github.com/gabrielpaulachaves/blogapp)
+### 📝 [Blog App](https://github.com/gabrielpaulachaves/blogapp)
 
 Aplicação de blog criada para praticar desenvolvimento backend, operações com dados e estruturação de uma aplicação em Node.js.
 
@@ -109,7 +115,7 @@ Aplicação de blog criada para praticar desenvolvimento backend, operações co
 <tr>
 <td width="50%" valign="top">
 
-### [CIPA](https://github.com/gabrielpaulachaves/CIPA)
+### 🦺 [CIPA](https://github.com/gabrielpaulachaves/CIPA)
 
 Projeto desenvolvido para aplicar conceitos de programação em uma solução prática, com foco em organização e uso em contexto real.
 
@@ -122,7 +128,7 @@ Projeto desenvolvido para aplicar conceitos de programação em uma solução pr
 </td>
 <td width="50%" valign="top">
 
-### [Node](https://github.com/gabrielpaulachaves/node)
+### 🟢 [Node](https://github.com/gabrielpaulachaves/node)
 
 Repositório dedicado aos meus estudos de **Node.js**, com exercícios, testes e projetos usados para consolidar conceitos de backend.
 
@@ -138,19 +144,19 @@ Repositório dedicado aos meus estudos de **Node.js**, com exercícios, testes e
 
 ---
 
-## Atualmente estudando
+## 📚 Atualmente estudando
 
-- Desenvolvimento de APIs REST
-- Node.js e Express
-- MongoDB e MySQL
-- Organização de projetos backend
-- JavaScript assíncrono
+- 🌐 Desenvolvimento de APIs REST
+- 🟢 Node.js e Express
+- 🗄️ MongoDB e MySQL
+- 🧱 Organização de projetos backend
+- ⏳ JavaScript assíncrono
 
 ---
 
 <div align="center">
 
-### Em constante evolução, um projeto de cada vez.
+### ✨ Em constante evolução, um projeto de cada vez.
 
 <a href="mailto:bielpchaves@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
@@ -158,5 +164,9 @@ Repositório dedicado aos meus estudos de **Node.js**, com exercícios, testes e
 <a href="https://github.com/gabrielpaulachaves">
   <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
+
+<br><br>
+
+<sub>☕ Código, prática e evolução.</sub>
 
 </div>
