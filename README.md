@@ -172,6 +172,9 @@ Repositório dedicado aos meus estudos de **Node.js**, com exercícios, testes e
 <a href="https://github.com/gabrielpaulachaves">
   <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
+<a href="https://www.linkedin.com/in/gabrielpaulachaves">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
 <br><br>
 
