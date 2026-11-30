@@ -192,19 +192,21 @@ Sistema web desenvolvido a partir de uma necessidade real, com foco no gerenciam
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-### 📝 [Blog App](https://github.com/gabrielpaulachaves/blogapp)
+### 🐍 [Python](https://github.com/gabrielpaulachaves/Python)
 
-Projeto de aplicação de blog desenvolvido para praticar desenvolvimento backend, organização de aplicações e manipulação de dados.
+Repositório dedicado aos meus estudos em Python, contendo exercícios, práticas de programação, conteúdos acadêmicos e experimentações para desenvolver minha lógica e aprofundar meus conhecimentos na linguagem.
 
-**Tecnologias:** JavaScript • Node.js • MongoDB
+**Tecnologias:** Python
 
-<a href="https://github.com/gabrielpaulachaves/blogapp">
-  <img src="https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver Blog App">
+<a href="https://github.com/gabrielpaulachaves/Python">
+  <img src="https://img.shields.io/badge/VER_REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver Python">
 </a>
 
 </td>
+
 
 <td width="50%" valign="top">
 
